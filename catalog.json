@@ -1,0 +1,28 @@
+{
+ "id": "w028",
+ "title": "九成宮醴泉銘",
+ "yomi": "きゅうせいきゅうれいせんめい",
+ "aliases": [
+  "九成宮",
+  "九成宮銘"
+ ],
+ "writer": "欧陽詢",
+ "writerYomi": "おうようじゅん",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "九成宮醴泉銘",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-故帖000075_九成宮醴泉銘_冊.pdf",
+   "images": "28 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
